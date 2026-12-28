@@ -1,5 +1,5 @@
 # KIRC-MultiSurv
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25721817.svg)](https://doi.org/10.5281/zenodo.25721817)
 **Version 1.0.0 | Research software**
 
 Enock Kumi Ackaah — Department of Mathematics and Statistics, Georgia State University.
