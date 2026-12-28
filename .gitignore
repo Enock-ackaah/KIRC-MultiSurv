@@ -1,0 +1,30 @@
+# Patient-level and locally generated data, results, and models
+/data/
+/results/
+/software_release_logs/
+*.rds
+*.RDS
+*.RData
+*.rda
+*.pt
+*.pth
+*.ckpt
+*.log
+.Rhistory
+.Rproj.user/
+.Renviron
+.env
+.env.*
+*.pem
+*.key
+renv/library/
+__pycache__/
+.DS_Store
+Thumbs.db
+
+/validation_results/
+
+# Additional locally generated archives and review artifacts
+*.zip
+*.tar.gz
+/release_evidence/

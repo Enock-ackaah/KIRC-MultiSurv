@@ -1,0 +1,16 @@
+"panel","variant","analysis","label","attention","clinical_tokens","genomic_tokens","clinical_anchor","harrell_C","full_advantage_harrell_C","IBS_0_to_5yr","full_advantage_IBS_0_to_5yr"
+"A. Original anchored - matched configuration","11_full_transformer","reference","Full anchored transformer",TRUE,TRUE,TRUE,TRUE,"0.8091 (0.0487)",,"0.1170 (0.0206)",
+"A. Original anchored - matched configuration","12A_no_attention","matched_config","No attention",FALSE,TRUE,TRUE,TRUE,"0.8093 (0.0485)",-0.000195799390182616,"0.1170 (0.0206)",-2.03368759334271e-05
+"A. Original anchored - matched configuration","12B_no_anchor","matched_config","No clinical anchor",TRUE,TRUE,TRUE,FALSE,"0.7000 (0.0723)",0.109132738770127,"0.1576 (0.0214)",0.0406143131950535
+"A. Original anchored - matched configuration","12C_clinical_only","matched_config","Clinical tokens only",TRUE,TRUE,FALSE,TRUE,"0.8101 (0.0492)",-0.00102069491026082,"0.1169 (0.0209)",-0.000155822403674527
+"A. Original anchored - matched configuration","12D1_genomic_with_anchor","matched_config","Genomic tokens + clinical anchor",TRUE,FALSE,TRUE,TRUE,"0.8090 (0.0477)",9.75889832721899e-05,"0.1169 (0.0210)",-6.70005958409076e-05
+"A. Original anchored - matched configuration","12D2_genomic_only","matched_config","Genomic only",TRUE,FALSE,TRUE,FALSE,"0.5926 (0.0872)",0.216535112015703,"0.1654 (0.0128)",0.0483818580540169
+"B. Original anchored - separately retuned","12A_no_attention","retuned","No attention",FALSE,TRUE,TRUE,TRUE,"0.8089 (0.0483)",0.000197842619437605,"0.1171 (0.0207)",7.6456079443174e-05
+"B. Original anchored - separately retuned","12B_no_anchor","retuned","No clinical anchor",TRUE,TRUE,TRUE,FALSE,"0.7727 (0.0304)",0.0364067962361664,"0.1369 (0.0062)",0.0198538530844149
+"B. Original anchored - separately retuned","12C_clinical_only","retuned","Clinical tokens only",TRUE,TRUE,FALSE,TRUE,"0.8101 (0.0490)",-0.00102299754130901,"0.1170 (0.0208)",-1.90533983681462e-05
+"B. Original anchored - separately retuned","12D1_genomic_with_anchor","retuned","Genomic tokens + clinical anchor",TRUE,FALSE,TRUE,TRUE,"0.8085 (0.0495)",0.000567847664834975,"0.1175 (0.0206)",0.000448772063682973
+"B. Original anchored - separately retuned","12D2_genomic_only","retuned","Genomic only",TRUE,FALSE,TRUE,FALSE,"0.6290 (0.0573)",0.180160404924066,"0.1628 (0.0121)",0.0457466138761593
+"C. Unanchored long training - three seeds","14A_full_S12","seed_mean","Full unanchored transformer",TRUE,TRUE,TRUE,FALSE,"0.8189 (0.0494)",,"0.1190 (0.0182)",
+"C. Unanchored long training - three seeds","14B_no_attention","seed_mean","No attention",FALSE,TRUE,TRUE,FALSE,"0.7441 (0.0441)",0.0748279415504168,"0.1427 (0.0162)",0.0237020139771805
+"C. Unanchored long training - three seeds","14C_clinical_only","seed_mean","Clinical only",TRUE,TRUE,FALSE,FALSE,"0.8169 (0.0458)",0.00200728257680731,"0.1128 (0.0186)",-0.00620135442889505
+"C. Unanchored long training - three seeds","14D_genomic_only","seed_mean","Genomic only",TRUE,FALSE,TRUE,FALSE,"0.6591 (0.0546)",0.159796816411208,"0.1581 (0.0102)",0.0391013469380431

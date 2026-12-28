@@ -1,0 +1,9 @@
+"candidate","comparator","contrast_id","comparison","harrell_C","harrell_C_excludes_zero","IBS_0_to_5yr","IBS_0_to_5yr_excludes_zero"
+"11_original_transformer","10A_clinical_ridge_cox","C1","11 vs 10A","-0.00036 [-0.00388, +0.00293]",FALSE,"-0.00005 [-0.00059, +0.00044]",FALSE
+"13_inner_selected","10A_clinical_ridge_cox","C2","13 vs 10A","+0.00055 [-0.00357, +0.00463]",FALSE,"-0.00018 [-0.00085, +0.00043]",FALSE
+"14A_full_S12","10A_clinical_ridge_cox","C3","14A vs 10A","+0.00941 [-0.01046, +0.03046]",FALSE,"-0.00206 [-0.00978, +0.00590]",FALSE
+"14A_full_S12","11_original_transformer","C4","14A vs 11","+0.00977 [-0.00964, +0.03075]",FALSE,"-0.00201 [-0.00973, +0.00597]",FALSE
+"14A_full_S12","14B_no_attention","C5","14A vs 14B","+0.07483 [+0.04559, +0.10412]",TRUE,"+0.02370 [+0.01139, +0.03653]",TRUE
+"14A_full_S12","14C_clinical_only","C6","14A vs 14C","+0.00201 [-0.01238, +0.01571]",FALSE,"-0.00620 [-0.01325, +0.00053]",FALSE
+"14A_full_S12","14D_genomic_only","C7","14A vs 14D","+0.15980 [+0.11638, +0.20139]",TRUE,"+0.03910 [+0.02417, +0.05501]",TRUE
+"14C_clinical_only","10A_clinical_ridge_cox","C8","14C vs 10A","+0.00741 [-0.00669, +0.02253]",FALSE,"+0.00414 [-0.00086, +0.00950]",FALSE

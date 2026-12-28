@@ -1,0 +1,10 @@
+KIRC-MultiSurv v1.0.0
+
+Public release preparation completed.
+
+Author reviewed the candidate package.
+Author authorized public redistribution.
+Both automated identifier findings were dummy placeholders.
+Public-package smoke test: 6 PASS, 3 NOT_RUN.
+External validation: NOT PERFORMED.
+Repository and DOI publication: PENDING.

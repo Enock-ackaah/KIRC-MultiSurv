@@ -1,0 +1,7 @@
+"stage","description","checks","passed","status"
+"21A","Table 1: Cohort characteristics",22,22,"PASS"
+"21B","Table 2: Comparative model performance",614,614,"PASS"
+"21C","Table 3: Ablation studies",1025,1025,"PASS"
+"21D","Table 4: Sensitivity and robustness",766,766,"PASS"
+"21E","Table 5: Statistical uncertainty",929,929,"PASS"
+"21F","Table 6: Calibration and predictive reliability",1042,1042,"PASS"

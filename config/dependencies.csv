@@ -1,0 +1,19 @@
+package,observed_version,requirement,scope
+R,4.6.0,author-session version,all
+survival,3.8-6,required,modeling and preprocessing
+glmnet,,>=5.0,elastic-net Cox
+ranger,0.18.0,required,random survival forest
+torch,0.17.0,R package and installed backend,neural and transformer
+matrixStats,1.5.0,required,genomic preprocessing
+irlba,2.4.1,required,genomic PCA
+readxl,1.5.0,required,clinical and supplementary workbooks
+httr,1.4.8,required for related audits,network
+jsonlite,2.0.0,required for related audits,network
+xml2,1.5.2,required for related audits,network
+digest,0.6.39,required for related scripts,hashing
+zip,,optional,publication archive
+curl,,required,verified TCGA-CDR download
+BiocManager,,setup only,Bioconductor installer
+TCGAbiolinks,,required,TCGA GDC acquisition
+SummarizedExperiment,,required,raw RNA object and assay extraction
+renv,,optional environment tooling,lockfile generation after validated runtime
