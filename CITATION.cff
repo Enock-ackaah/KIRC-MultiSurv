@@ -3,15 +3,20 @@ message: "If you use this software, please cite the verified public release and 
 title: "KIRC-MultiSurv: Transformer-Based Multimodal Survival Modeling for Clear Cell Renal Cell Carcinoma"
 type: software
 version: "1.0.0"
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.25721817"
 license: MIT
 authors:
   - family-names: Ackaah
     given-names: Enock Kumi
     affiliation: "Georgia State University, Department of Mathematics and Statistics"
+repository-code: "https://github.com/Enock-ackaah/KIRC-MultiSurv"
+url: "https://doi.org/10.5281/zenodo.25721817"
 keywords:
   - survival analysis
   - multimodal learning
   - transformer
   - renal cell carcinoma
   - transcriptomics
-
+  - computational reproducibility
+  - biomedical machine learning
